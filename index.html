@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code-Editor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+ 
+    <div class="code-editor-container">
+      <div class="code-editor html-editor">
+        <div class="head-editor">
+          <div class="left-head">
+            <img
+              src="https://img.icons8.com/color/48/000000/html-5.png"
+              alt=""
+              width="35px"
+            />
+            <span>HTML</span>
+          </div>
+          <div class="right-head">
+            <img src="copy.svg" alt="" class="copy1 copy"/>
+          </div>
+        </div>
+        <textarea class="html-input" spellcheck="false"></textarea>
+      </div>
+      <div class="code-editor css-editor">
+        <div class="head-editor">
+          <div class="left-head">
+            <img
+              src="https://img.icons8.com/color/48/000000/css3.png"
+              alt=""
+              width="35px"
+            />
+            <span>CSS</span>
+          </div>
+          <div class="right-head">
+            <img src="copy.svg" alt="" class="copy2 copy"/>
+          </div>
+        </div>
+        <textarea  class="css-input" spellcheck="false"></textarea>
+      </div>
+      <div class="code-editor js-editor">
+        <div class="head-editor">
+          <div class="left-head">
+            <img
+              src="https://img.icons8.com/color/48/000000/javascript.png"
+              alt=""
+              width="35px"
+            />
+            <span>JS</span>
+          </div>
+          <div class="right-head">
+            <img src="copy.svg" alt="" class="copy3 copy"/>
+          </div>
+        </div>
+        <textarea class="js-input" spellcheck="false"></textarea>
+      </div>
+    </div>
+    <div class="output-container">
+      <div class="output-head">
+        <span>Output</span>
+        <img src="save.svg" alt="" id="save">
+        <img src="full.svg" alt="" id="full">
+      </div>
+      <iframe id="output"></iframe>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
